@@ -18,9 +18,9 @@ export const envConfig: AppEnvConfig = {
   appName: import.meta.env.VITE_APP_NAME?.trim() || 'PashuRaksha',
   supabaseUrl: import.meta.env.VITE_SUPABASE_URL?.trim() || '',
   supabaseAnonKey: import.meta.env.VITE_SUPABASE_ANON_KEY?.trim() || '',
-  defaultMapLat: parseNumber(import.meta.env.VITE_DEFAULT_MAP_LAT, 20.5937),
-  defaultMapLng: parseNumber(import.meta.env.VITE_DEFAULT_MAP_LNG, 78.9629),
-  defaultMapZoom: parseNumber(import.meta.env.VITE_DEFAULT_MAP_ZOOM, 5),
+  defaultMapLat: parseNumber(import.meta.env.VITE_DEFAULT_MAP_LAT, 12.9716),
+  defaultMapLng: parseNumber(import.meta.env.VITE_DEFAULT_MAP_LNG, 77.5946),
+  defaultMapZoom: parseNumber(import.meta.env.VITE_DEFAULT_MAP_ZOOM, 12),
   geminiEnabled: import.meta.env.VITE_GEMINI_ENABLED === 'true',
 };
 

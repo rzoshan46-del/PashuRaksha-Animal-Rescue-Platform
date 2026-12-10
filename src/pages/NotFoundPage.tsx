@@ -19,13 +19,13 @@ export function NotFoundPage() {
         </CardHeader>
         <CardContent className="space-y-4">
           <p className="text-sm text-muted-foreground">
-            The requested route is not part of the Phase 0 foundation. Return to the
-            overview page to continue.
+            The requested route does not exist on PashuRaksha. Return to the home
+            page to continue.
           </p>
           <Button asChild>
             <Link to={ROUTES.HOME}>
               <ArrowLeft className="h-4 w-4" />
-              Return to Overview
+              Return Home
             </Link>
           </Button>
         </CardContent>
