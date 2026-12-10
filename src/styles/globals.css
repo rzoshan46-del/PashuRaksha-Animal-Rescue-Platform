@@ -1,0 +1,72 @@
+@import 'leaflet/dist/leaflet.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Warm cream background & surfaces */
+    --background: 38 44% 97%;
+    --foreground: 154 43% 14%;
+
+    --card: 40 50% 99%;
+    --card-foreground: 154 43% 14%;
+
+    --popover: 40 50% 99%;
+    --popover-foreground: 154 43% 14%;
+
+    /* Forest green primary */
+    --primary: 154 43% 18%;
+    --primary-foreground: 38 44% 97%;
+
+    /* Soft sage-cream secondary */
+    --secondary: 37 29% 91%;
+    --secondary-foreground: 154 43% 18%;
+
+    --muted: 37 25% 92%;
+    --muted-foreground: 153 18% 36%;
+
+    /* Subtle coral accent */
+    --accent: 11 70% 60%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 48%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 35 24% 85%;
+    --input: 35 24% 85%;
+    --ring: 154 43% 24%;
+
+    --radius: 0.75rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply font-display tracking-tight;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-ring;
+  }
+}
+
+/* Ensure Leaflet map tiles and controls blend cleanly with the UI */
+.leaflet-container {
+  font-family: inherit;
+  z-index: 1;
+}
